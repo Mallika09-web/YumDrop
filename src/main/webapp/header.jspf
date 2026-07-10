@@ -1,0 +1,26 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
+
+<nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="${pageContext.request.contextPath}/index.jsp" class="${pageTitle == 'home' ? 'active' : ''}">Home</a></li>
+        <li><a href="${pageContext.request.contextPath}/about.jsp" class="${pageTitle == 'about' ? 'active' : ''}">About Us</a></li>
+        <li><a href="${pageContext.request.contextPath}/faq.jsp" class="${pageTitle == 'faq' ? 'active' : ''}">FAQ</a></li>
+        <li><a href="${pageContext.request.contextPath}/contact.jsp" class="${pageTitle == 'contact' ? 'active' : ''}">Contact</a></li>
+    </ul>
+
+    <a href="${pageContext.request.contextPath}/index.jsp" class="logo">YumDrop</a>
+
+    <div class="nav-right">
+        <c:if test="${sessionScope.user != null}">
+            <a href="${pageContext.request.contextPath}/cart.jsp" class="icon-link">Cart</a>
+            <a href="${pageContext.request.contextPath}/order-history.jsp" class="icon-link">Orders</a>
+            <span class="icon-link">Hi, ${sessionScope.userName}</span>
+            <a href="${pageContext.request.contextPath}/logout" class="order-btn">Logout</a>
+        </c:if>
+        <c:if test="${sessionScope.user == null}">
+            <a href="${pageContext.request.contextPath}/login.jsp" class="icon-link">Login</a>
+            <a href="${pageContext.request.contextPath}/register.jsp" class="order-btn">Register</a>
+        </c:if>
+    </div>
+</nav>

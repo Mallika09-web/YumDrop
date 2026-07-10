@@ -1,0 +1,16 @@
+<div class="admin-sidebar">
+    <div class="logo" style="font-weight:800;font-size:16px;display:flex;align-items:center;gap:8px;">
+        <span style="width:26px;height:26px;background:var(--lemon);border-radius:7px;display:flex;align-items:center;justify-content:center;color:var(--olive);font-size:13px;">&#127829;</span>
+        YumDrop Admin
+    </div>
+    <a href="<%= ctx %>/admin/dashboard" class="<%= currentPage.equals("dashboard") ? "active" : "" %>">Dashboard</a>
+    <a href="<%= ctx %>/admin/manage-restaurants" class="<%= currentPage.equals("restaurants") ? "active" : "" %>">Restaurants</a>
+    <a href="<%= ctx %>/admin/manage-menu" class="<%= currentPage.equals("menu") ? "active" : "" %>">Menu Items</a>
+    <a href="<%= ctx %>/admin/manage-orders" class="<%= currentPage.equals("orders") ? "active" : "" %>">Orders</a>
+    <a href="<%= ctx %>/admin/manage-users" class="<%= currentPage.equals("users") ? "active" : "" %>">Users</a>
+    <a href="<%= ctx %>/admin/manage-delivery" class="<%= currentPage.equals("delivery") ? "active" : "" %>">Delivery Agents</a>
+    <a href="<%= ctx %>/admin/manage-offers" class="<%= currentPage.equals("offers") ? "active" : "" %>">Offers</a>
+    <a href="<%= ctx %>/admin/manage-categories" class="<%= currentPage.equals("categories") ? "active" : "" %>">Categories</a>
+    <a href="<%= ctx %>/admin/manage-reviews" class="<%= currentPage.equals("reviews") ? "active" : "" %>">Reviews</a>
+    <a href="<%= ctx %>/logout" style="margin-top:24px; color:#f7ea48;">Logout</a>
+</div>
